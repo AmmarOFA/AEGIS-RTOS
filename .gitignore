@@ -1,0 +1,14 @@
+# Compiled binaries and CMake build output
+build/
+*.elf
+*.bin
+*.hex
+*.map
+*.obj
+*.o
+*.su
+
+# Local IDE / Clangd caches
+.settings/
+.clangd/
+.cache/
